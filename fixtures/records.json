@@ -51,6 +51,18 @@
       "visible": [
         "model",
         "info"
+      ],
+      "glyphRuns": [
+        {
+          "start": 0,
+          "end": 7,
+          "segment": "model"
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "segment": "info"
+        }
       ]
     },
     {

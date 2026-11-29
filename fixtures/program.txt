@@ -1,0 +1,6 @@
+paragraph box base rtl
+ isolate rtl "עברית"
+ isolate ltr "XR-12"
+ label link id spec spans "XR-12"
+ cluster "é" width 1
+ keep "(" and ")" inside model

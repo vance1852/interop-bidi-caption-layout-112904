@@ -1,0 +1,93 @@
+{
+  "glyphProfiles": {
+    "basic": {
+      "é": 1,
+      "中": 2,
+      "(": 1,
+      ")": 1
+    },
+    "hall": {
+      "é": 1,
+      "中": 2,
+      "(": 1,
+      ")": 1
+    }
+  },
+  "segments": [
+    {
+      "text": "עברית",
+      "dir": "R",
+      "isolate": "info"
+    },
+    {
+      "text": "(XR-12)",
+      "dir": "L",
+      "isolate": "model"
+    },
+    {
+      "text": "中 é",
+      "dir": "L",
+      "id": "spec"
+    }
+  ],
+  "targets": {
+    "small": {
+      "cols": 7,
+      "rows": 2,
+      "isolates": false
+    },
+    "hall": {
+      "cols": 16,
+      "rows": 2,
+      "isolates": true
+    }
+  },
+  "replies": [
+    {
+      "device": "small",
+      "wid": 10,
+      "revision": 1,
+      "row": 0,
+      "visible": [
+        "model",
+        "info"
+      ]
+    },
+    {
+      "device": "small",
+      "wid": 7,
+      "revision": 2,
+      "row": 0,
+      "visible": [
+        "info"
+      ]
+    },
+    {
+      "device": "hall",
+      "wid": 16,
+      "revision": 2,
+      "row": 0,
+      "visible": [
+        "spec",
+        "model",
+        "info"
+      ]
+    }
+  ],
+  "clicks": [
+    {
+      "device": "small",
+      "wid": 10,
+      "revision": 1,
+      "at": [
+        0,
+        2
+      ]
+    }
+  ],
+  "widths": {
+    "modelWithoutParens": 5,
+    "modelWithParens": 7,
+    "rule": "logical-cluster"
+  }
+}
